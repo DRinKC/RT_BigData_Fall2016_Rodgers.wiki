@@ -1,6 +1,6 @@
 # Lab Assignment #1
 ## Word Count of Sentences Using IntelliJ 
 
-This is a wiki page to briefly explain the lab assignment, which is a Java-based project designed to take sentences as input, count the number of words (using Spark's Word Count program) and output the results in descending order by count.
+This is a wiki page to briefly explain the lab assignment, which is a Scala-based project designed to take sentences as input, count the number of words (using Spark's Word Count program) and output the results in descending order by count.
 
-To access the source code, navigate to Lab1 -> Source -> WordCount.java
+To access the source code, navigate to Lab1 -> Source -> WordCount.scala
