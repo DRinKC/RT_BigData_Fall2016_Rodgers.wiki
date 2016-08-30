@@ -1,5 +1,5 @@
 # Lab Assignment #1
-## Word Count of Sentences Using IntelliJ 
+## Count of Sentences Using Spark in IntelliJ 
 
 This is a wiki page to briefly explain the lab assignment, which is a Scala-based project designed to take sentences as input, count the number of sentences (using Spark) and output the results in alphabetical order.
 
