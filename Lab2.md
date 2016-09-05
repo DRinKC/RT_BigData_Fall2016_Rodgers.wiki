@@ -5,6 +5,6 @@ This lab involves using Spark to write two transformations and two actions on a 
 
 Here is the diagram to better understand the workflow of the program:
 
-[[https://github.com/DRinKC/RT_BigData_Fall2016_Rodgers/tree/master/Lab2/Lab2Diagram.png]]
+[[https://github.com/DRinKC/RT_BigData_Fall2016_Rodgers/master/Lab2/Lab2Diagram.png]]
 
 This diagram shows the general importance of being able to filter a text file based on a given parameter, sampling that filtered data and performing an action. This simplified use case can be applied more generally to research that involves analyzing large amounts of raw data that probably requires some sort of filter/sampling process before it can be analyzed in a certain way.
